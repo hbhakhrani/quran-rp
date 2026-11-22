@@ -29,3 +29,10 @@ npx -y firebase-tools@latest login
 npm run deploy:dev    # Deploy to https://noor-line-quran-dev.web.app
 npm run deploy:prod   # Promote to https://noor-line-quran.web.app
 ```
+
+## Credits & Attribution
+- **Quranic Text & Translations:** Sourced via the public [Quran.com API v4](https://quran.com/developers) (Uthmani & IndoPak scripts; English translation: *The Clear Quran* by Dr. Mustafa Khattab).
+- **Arabic Fonts:** [Scheherazade New](https://fonts.google.com/specimen/Scheherazade+New), [Amiri Quran](https://fonts.google.com/specimen/Amiri+Quran), and [Noto Naskh Arabic](https://fonts.google.com/specimen/Noto+Naskh+Arabic) via Google Fonts (SIL Open Font License 1.1).
+
+## License
+Source code is licensed under the [MIT License](LICENSE). Third-party Quranic data, translations, and fonts remain subject to their respective upstream licenses and attribution terms.
