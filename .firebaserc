@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "default": "noor-line-quran"
+  },
+  "targets": {
+    "noor-line-quran": {
+      "hosting": {
+        "prod": [
+          "noor-line-quran"
+        ],
+        "dev": [
+          "noor-line-quran-dev"
+        ]
+      }
+    }
+  }
+}

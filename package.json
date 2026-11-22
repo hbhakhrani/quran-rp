@@ -1,0 +1,26 @@
+{
+  "name": "quran-rp",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "High-contrast, single-line, large-font Quran reader designed for Retinitis Pigmentosa and low-vision readers.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run deploy:dev",
+    "deploy:dev": "npm run build && npx -y firebase-tools@latest deploy --only hosting:dev",
+    "deploy:prod": "npm run build && npx -y firebase-tools@latest deploy --only hosting:prod"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.1.0"
+  }
+}
